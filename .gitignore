@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# too large for version control (~450MB, exceeds GitHub's 100MB limit)
+# download from https://analyse.kmi.open.ac.uk/open_dataset
+studentVle.csv
+
+.claude/
